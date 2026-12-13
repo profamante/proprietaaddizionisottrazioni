@@ -48,10 +48,10 @@
 
     <section id="associativa"><div class="kicker">Addizione · Proprietà 2</div><h2>Associativa: forma una squadra</h2>
       <p>In un’addizione con almeno tre addendi puoi <strong>raggrupparne due</strong> e sommarli per primi. Il totale non cambia. Cerca una coppia che faccia 10, 100 o un altro numero comodo.</p>
-      <div class="formula">27 + <span class="accent">3 + 15</span> = 27 + <span class="accent">(3 + 15)</span> = 45</div>
-      <div class="grid"><div class="card"><strong>Calcolo più comodo</strong><p>(27 + 3) + 15 = 30 + 15 = <strong>45</strong></p></div><div class="card"><strong>Puoi scegliere la coppia</strong><p>Il risultato rimane 45 anche se raggruppi 3 e 15.</p></div></div>
+      <div class="formula">15 + 3 + 27 = 15 + <span class="accent">(3 + 27)</span> = 15 + <span class="accent">30</span> = 45</div>
+      <div class="grid"><div class="card"><strong>Prima il gruppo</strong><p>3 + 27 = <strong>30</strong>: i due addendi vicini formano una decina tonda.</p></div><div class="card"><strong>Poi la somma</strong><p>15 + 30 = <strong>45</strong>. L’ordine degli addendi è rimasto uguale.</p></div></div>
       <div class="rule"><strong>Regola:</strong> (a + b) + c = a + (b + c). Puoi unire i gruppi nel modo più conveniente.</div>
-      <div class="lab" id="lab-assoc"><h3>Trova il gruppo comodo</h3><p>Per fare 100 subito, quali due addendi raggruppi?</p><div class="challenge">64 + 28 + 36</div><div class="row"><button class="choice" data-answer="64 e 36">64 e 36</button><button class="choice" data-answer="64 e 28">64 e 28</button><button class="choice" data-answer="28 e 36">28 e 36</button></div><div class="feedback" role="status" aria-live="polite">Scegli la coppia.</div></div>
+      <div class="lab" id="lab-assoc"><h3>Trova il gruppo comodo</h3><p>Per fare 100 subito, quali due addendi vicini raggruppi?</p><div class="challenge">28 + 64 + 36</div><div class="row"><button class="choice" data-answer="64 e 36">64 e 36</button><button class="choice" data-answer="28 e 64">28 e 64</button><button class="choice" data-answer="28 e 36">28 e 36</button></div><div class="feedback" role="status" aria-live="polite">Scegli la coppia.</div></div>
     </section>
 
     <section id="dissociativa"><div class="kicker">Addizione · Proprietà 3</div><h2>Dissociativa: scomponi per semplificare</h2>
@@ -91,7 +91,7 @@
     'use strict';
     const mini = [
       ['lab-comm','18','Giusto! Hai scambiato 18 e 5. La somma resta 23.','La commutativa scambia i posti: il primo addendo si sposta alla fine.'],
-      ['lab-assoc','64 e 36','Esatto: 64 + 36 = 100. Poi aggiungi 28 e ottieni 128.','Cerca due numeri che completano un centinaio.'],
+      ['lab-assoc','64 e 36','Esatto: 28 + (64 + 36) = 28 + 100 = 128.','Cerca due addendi vicini che completano un centinaio.'],
       ['lab-diss','2 + 14','Perfetto: 38 + 2 = 40, poi 40 + 14 = 54.','Quanto manca a 38 per arrivare a 40?'],
       ['lab-inv','83 − 40','Corretto: hai aggiunto 1 a entrambi. 83 − 40 = 43.','Per far diventare 39 un 40, aggiungi 1 anche a 82.']
     ];
